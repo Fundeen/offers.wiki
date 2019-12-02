@@ -11,5 +11,15 @@ Actualmente cuenta con un equipo de 9 personas dedicadas full-time (en Ávila y 
 
 ## Cómo lo harás
 
-***
+## Con quién lo harías
 
+## Cuándo lo harás
+
+## Dónde lo harás
+
+## Qué pedimos
+
+## Qué ofrecemos
+
+## ¿Cómo aplico?
+Si tienes alguna duda que no este en esta página, simplemente péganos un toque a careers@fundeen.com . Si estas decido a formar parte Fundeen, completa este para conocerte un poco mejor ;)
