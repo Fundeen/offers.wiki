@@ -2,14 +2,29 @@ Fundeen, la start-up que permite a particulares invertir en proyectos de energí
 
 Actualmente somos un equipo de 9 personas dedicadas full-time (en Ávila y en Madrid). ¡Contarás con todo el apoyo del equipo y te transmitiremos toda nuestra energía para convertirnos en la mayor start-up de impacto en España! Únete a nosotros y ayúdanos a democratizar la inversión en energías renovables.
 ## Qué harás
+Serás el responsable del área Front y trabajarás codo con codo con el Head of Backend y el Head of Product. Contaras con Víctor(head of frontend hasta que llegues tu) para esta transición pero con total poder de decisión desde el minuto 1.
 
+Tenemos un equipo pequeño pero matón, Emilio es nuestro frontend junior y Victor seguirá echando una mano cuando haga falta.
+
+Entre tus tareas principales deberás:
+* Desarrollar las nuevas funcionalidades
+* Mantener y actualizar todo nuestro stack front
+* Diseñar y ejecutar test unitarios y funcionales 
 ### En 1 mes...
+Conocerás que es Fundeen, asi como todas las funcionalidades que tenemos en nuestro roadmap. 
+
+Estarás tirando tus primeras líneas de código y continuando con las funcionalidades en desarrollo. Serás experto en catar los pinchos de tortilla de los viernes.
 
 ### En 3 meses
+Ya estarás empezando a rodar, aportando tu granito de arena y compartiendo tu visión de cómo crees que las cosas pueden mejorar. 
 
 ### En 6 meses
+La parte front estará controlada y tendrás claro que trabajar en Fundeen ha sido de las mejores decisiones de tu vida.
 
 ## Cómo lo harás
+Todo el equipo tiene el foco en construir y cuidar nuestro producto, no queremos a nadie que caliente la silla.
+
+Nacho, Víctor estarán ahí para definir las nuevas funcionalidades y siguientes pasos tecnológicos, pero necesitamos de todo el equipo para arrimar el hombro y ser proactivos. Queremos que vayas mas allá de maquetar pantallas y codificar algoritmos!
 
 ## Con quién lo harías
 Todo nuestro equipo merece una presentación especial pero colaboraras mas a menudo con:
@@ -18,10 +33,6 @@ Todo nuestro equipo merece una presentación especial pero colaboraras mas a men
 [Víctor Gutiérrez](https://www.linkedin.com/in/victorgutierrezmartin/) (Head of Product) - Hasta hace unas semanas, head of frontend xD. Te guiara en tus primeras semanas y echara un cable al equipo de front cuando haga falta. 
 
 [Guzmán Arce](https://www.linkedin.com/in/guzmanarcesaez/) (Backend Developer) - Famoso por sus tartas de queso y responsable de nuestros kilos de más. También conoce todas las tripas de Fundeen al dedillo.
-
-
-
-
 
 ## Cuándo lo harás
 Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar desde casa por la tarde. Aunque, como todo en los primeros pasos de una startup, esto es flexible y negociable.
