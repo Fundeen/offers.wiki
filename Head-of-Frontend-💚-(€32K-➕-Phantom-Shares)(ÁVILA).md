@@ -46,9 +46,9 @@ Todo nuestro equipo merece una presentación especial pero colaboraras mas a men
 Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar desde casa por la tarde. Aunque, como todo en los primeros pasos de una startup, esto es flexible y negociable.
 
 ## Dónde lo harás
-Tenemos oficinas en Ávila y Madrid. Este puesto es para nuestra oficina de Ávila(en el centro, Plaza Santa Teresa), donde se encuentra nuestro equipo técnico(frontend y backend). 
+Tenemos oficinas en Ávila y Madrid. Este puesto es para **nuestra oficina de Ávila**(en el centro, Plaza Santa Teresa), donde se encuentra nuestro equipo técnico. 
 
-Además podemos escaparnos algún día a la oficina de Madrid(Google Campus) para asistir a los eventos que allí se organizan.
+Además nos escapamos al menos una vez al mes a la oficina de Madrid(Google Campus) para asistir a los eventos que allí se organizan.
 
 ## Qué pedimos
 En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los días se levanten con el propósito de querer cambiar el mundo. Pero somos conscientes que solo con actitud no levantamos nuestro frontend en AWS, por eso esta es nuestra carta a los reyes magos:
