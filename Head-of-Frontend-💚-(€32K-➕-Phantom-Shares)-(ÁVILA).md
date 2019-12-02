@@ -11,7 +11,7 @@ Entre tus tareas principales deberás:
 * Mantener y actualizar todo nuestro stack front
 * Diseñar y ejecutar test unitarios y funcionales 
 ### En 1 mes...
-Conocerás que es Fundeen, asi como todas las funcionalidades que tenemos en nuestro roadmap. 
+Conocerás que es Fundeen, así como todas las funcionalidades que tenemos en nuestro roadmap. 
 
 No tenemos prisa, en este tiempo queremos que conozcas bien la infraestructura y tengamos una buena base para la toma de decisiones futuras. 
 
@@ -21,25 +21,25 @@ Ya estarás empezando a rodar, aportando tu granito de arena y compartiendo tu v
 
 Es posible que tomes decisiones importantes en nuestro stack o se realicen cambios importantes para adaptar nuestro stack a tu forma de trabajar. Víctor tendrá cada vez menos peso en el equipo y tomaras las riendas de todo el departamento.
 
-Deberás implementar un sistema básico de testing que nos ayude a ser más fiables. Tambien habrás visto qué partes del código necesitan ser refactorizadas o cuales mejoradas y estarás manos a la obra.
+Deberás implementar un sistema básico de testing que nos ayude a ser más fiables. También habrás visto qué partes del código necesitan ser refactorizadas o cuales mejoradas y estarás manos a la obra.
 
 ### En 6 meses
 La parte front estará controlada y tendrás claro que trabajar en Fundeen ha sido de las mejores decisiones de tu vida. 
 
-En estos seis meses se realizarán funcionalidades vitales para el devenir de la compañia y tu serás uno de los responsables de su ejecución con exito.
+En estos seis meses se realizarán funcionalidades vitales para el devenir de la compañía y tu serás uno de los responsables de su ejecución con éxito.
 
 ![](https://media.giphy.com/media/8g63zqQ5RPt60/giphy-downsized.gif)
 ## Cómo lo harás
 Todo el equipo tiene el foco en construir y cuidar nuestro producto, no queremos a nadie que caliente la silla.
 
-Nacho y Víctor estarán ahí para definir las nuevas funcionalidades y siguientes pasos tecnológicos, pero necesitamos de todo el equipo para arrimar el hombro y ser proactivos. Queremos que vayas mas allá de maquetar pantallas y codificar algoritmos!
+Nacho y Víctor estarán ahí para definir las nuevas funcionalidades y siguientes pasos tecnológicos, pero necesitamos de todo el equipo para arrimar el hombro y ser proactivos. ¡Queremos que vayas mas allá de maquetar pantallas y codificar algoritmos!
 
 ## Con quién lo harías
-Todo nuestro equipo merece una presentación especial pero colaboraras mas a menudo con:
+Todo nuestro equipo merece una presentación especial, pero colaboraras mas a menudo con:
 
 [Nacho Baustista](https://www.linkedin.com/in/nachobs/) (CEO) - Co-Fundador hace más de 2 años de Fundeen. Es una pieza fundamental en el día a día de Fundeen(aunque cada vez tiene menos tiempo). Conoce como nadie Fundeen y marca la estrategia de la empresa.
 
-[Víctor Gutiérrez](https://www.linkedin.com/in/victorgutierrezmartin/) (Head of Product) - Hasta hace unas semanas, head of frontend xD. Te guiara en tus primeras semanas y echara un cable al equipo de front cuando haga falta. 
+[Víctor Gutiérrez](https://www.linkedin.com/in/victorgutierrezmartin/) (Head of Product) - Hasta hace unas semanas, head of frontend. Te guiara en tus primeras semanas y echara un cable al equipo de front cuando haga falta. 
 
 [Guzmán Arce](https://www.linkedin.com/in/guzmanarcesaez/) (Backend Developer) - Famoso por sus tartas de queso y responsable de nuestros kilos de más. También conoce todas las tripas de Fundeen al dedillo.
 
@@ -49,7 +49,7 @@ Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar de
 ## Dónde lo harás
 Tenemos oficinas en Ávila y Madrid. Este puesto es para **nuestra oficina de Ávila** (en el centro, Plaza Santa Teresa), donde se encuentra nuestro equipo técnico. 
 
-Además nos escapamos al menos una vez al mes a la oficina de Madrid (Google Campus) para asistir a los eventos que allí se organizan.
+Además, nos escapamos al menos una vez al mes a la oficina de Madrid (Google Campus) para asistir a los eventos que allí se organizan.
 
 ![Oficina Ávila](https://theopenoffice.com/media/k2/galleries/fundeen/2.jpg)
 
@@ -69,9 +69,9 @@ En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los
 ## Qué ofrecemos
 Fundeen se está consolidando como la referencia del sector con un producto digital que cada vez es más potente, por ello es el mejor momento para unirse ya que podrás ser uno de los responsables de una solución tecnológica que revolucionara el mundo del crownfunding en renovables.
 
-Pero como de eso no se come, ademas ofrecemos:
-* Salaraio de **32.000€** brutos anuales
-* **[Phantom Shares](https://lexgoapp.com/blog/que-son-las-phantom-shares-y-como-funcionan/)**, los exitos de Fundeen tendrán doble recompensa
+Pero como de eso no se come, además ofrecemos:
+* Salario de **32.000€** brutos anuales
+* **[Phantom Shares](https://lexgoapp.com/blog/que-son-las-phantom-shares-y-como-funcionan/)**, los éxitos de Fundeen tendrán doble recompensa
 * Horario flexible
 * Formar parte de una startup con un equipo joven, con experiencia, ambicioso y divertido
 * Actividades de team building
