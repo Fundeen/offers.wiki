@@ -32,7 +32,7 @@ En estos seis meses se realizarán funcionalidades vitales para el devenir de la
 ## Cómo lo harás
 Todo el equipo tiene el foco en construir y cuidar nuestro producto, no queremos a nadie que caliente la silla.
 
-Nacho, Víctor estarán ahí para definir las nuevas funcionalidades y siguientes pasos tecnológicos, pero necesitamos de todo el equipo para arrimar el hombro y ser proactivos. Queremos que vayas mas allá de maquetar pantallas y codificar algoritmos!
+Nacho y Víctor estarán ahí para definir las nuevas funcionalidades y siguientes pasos tecnológicos, pero necesitamos de todo el equipo para arrimar el hombro y ser proactivos. Queremos que vayas mas allá de maquetar pantallas y codificar algoritmos!
 
 ## Con quién lo harías
 Todo nuestro equipo merece una presentación especial pero colaboraras mas a menudo con:
