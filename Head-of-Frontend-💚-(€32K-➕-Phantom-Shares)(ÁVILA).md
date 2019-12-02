@@ -50,6 +50,8 @@ Tenemos oficinas en Ávila y Madrid. Este puesto es para **nuestra oficina de Á
 
 Además nos escapamos al menos una vez al mes a la oficina de Madrid(Google Campus) para asistir a los eventos que allí se organizan.
 
+![Oficina Ávila](https://theopenoffice.com/media/k2/galleries/fundeen/2.jpg)
+
 ## Qué pedimos
 En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los días se levanten con el propósito de querer cambiar el mundo. Pero somos conscientes que solo con actitud no levantamos nuestro frontend en AWS, por eso esta es nuestra carta a los reyes magos:
 * Experiencia equivalente a 4 o más años de experiencia en desarrollo Frontend
