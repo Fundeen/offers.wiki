@@ -15,8 +15,7 @@ Conocerás que es Fundeen, asi como todas las funcionalidades que tenemos en nue
 
 No tenemos prisa, en este tiempo queremos que conozcas bien la infraestructura y tengamos una buena base para la toma de decisiones futuras. 
 
-Estarás tirando tus primeras líneas de código y continuando con las funcionalidades en desarrollo. Serás experto en catar los pinchos de tortilla de los viernes.
-
+Estarás tirando tus primeras líneas de código y continuando con las funcionalidades en desarrollo.
 ### En 3 meses
 Ya estarás empezando a rodar, aportando tu granito de arena y compartiendo tu visión de cómo crees que las cosas pueden mejorar. 
 
