@@ -18,6 +18,16 @@ Actualmente somos un equipo de 9 personas dedicadas full-time (en Ávila y en Ma
 ## Dónde lo harás
 
 ## Qué pedimos
+En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los días se levanten con el propósito de querer cambiar el mundo. Pero somos conscientes que solo con actitud no levantamos nuestro frontend en AWS, por eso esta es nuestra carta a los reyes magos:
+* Dominio de Javascript y experiencia de 4 años con frameworks Frontend, especialmente Angular 2
+* Conocimientos de maquetación
+* Experiencia en el consumo de APIs REST
+* GIT
+* Pixel perfect, no queremos que nos definas todo nuestro branding pero es esencial que tengas aprecio por las interfaces y las buenas prácticas UX.
+### Para ir a por el 10
+* Metodologías ágiles
+* Testing JS
+* Escribir código ‘elegante’. Alguien modificará tu código en unos meses y debería entenderlo sin preguntarte :)
 
 ## Qué ofrecemos
 Fundeen se está consolidando como la referencia del sector con un producto digital que cada vez es más potente, por ello es el mejor momento para unirse ya que podrás ser uno de los responsables de una solución tecnológica que revolucionara el mundo del crownfunding en renovables.
