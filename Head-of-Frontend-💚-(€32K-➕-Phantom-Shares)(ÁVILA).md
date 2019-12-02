@@ -27,6 +27,7 @@ Deberás implementar un sistema básico de testing que nos ayude a ser más fiab
 La parte front estará controlada y tendrás claro que trabajar en Fundeen ha sido de las mejores decisiones de tu vida. 
 
 En estos seis meses se realizarán funcionalidades vitales para el devenir de la compañia y tu serás uno de los responsables de su ejecución con exito.
+
 ![](https://media.giphy.com/media/8g63zqQ5RPt60/giphy-downsized.gif)
 ## Cómo lo harás
 Todo el equipo tiene el foco en construir y cuidar nuestro producto, no queremos a nadie que caliente la silla.
