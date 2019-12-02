@@ -60,7 +60,7 @@ En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los
 * Conocimientos de maquetación y CSS
 * APIs REST
 * GIT
-* Pixel perfect, no queremos que nos rediseñes nuestra style guide(colaboramos con los cracks de [Mendesaltaren](https://mendesaltaren.com/)) pero es esencial que tengas aprecio por las interfaces y las buenas prácticas UX.
+* Pixel perfect, no queremos que nos rediseñes nuestra style guide (colaboramos con los cracks de [Mendesaltaren](https://mendesaltaren.com/)) pero es esencial que tengas aprecio por las interfaces y las buenas prácticas UX.
 ### Para ir a por el 10
 * Metodologías ágiles
 * Testing JS
