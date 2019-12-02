@@ -2,7 +2,7 @@ Fundeen, la start-up que permite a particulares invertir en proyectos de energí
 
 Actualmente somos un equipo de 9 personas dedicadas full-time (en Ávila y en Madrid). ¡Contarás con todo el apoyo del equipo y te transmitiremos toda nuestra energía para convertirnos en la mayor start-up de impacto en España! Únete a nosotros y ayúdanos a democratizar la inversión en energías renovables.
 ## Qué harás
-Serás el responsable del área Front y trabajarás codo con codo con el Head of Backend y el Head of Product. Contaras con apoyo para esta transición pero con total poder de decisión.
+Serás el responsable del área Front y trabajarás codo con codo con el Head of Product y el Head of Backend. Contaras con apoyo para esta transición pero con total poder de decisión.
 
 Tenemos un equipo pequeño pero matón, Emilio es nuestro frontend junior y Víctor seguirá echando una mano cuando haga falta.
 
