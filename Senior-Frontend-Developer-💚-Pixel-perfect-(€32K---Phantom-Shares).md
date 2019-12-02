@@ -27,6 +27,8 @@ Pero como de eso no se come, ademas ofrecemos:
 * Horario flexible
 * **[Phantom Shares](https://lexgoapp.com/blog/que-son-las-phantom-shares-y-como-funcionan/)**, los exitos de Fundeen tendrán doble recompensa
 * Formar parte de una startup con un equipo joven, con experiencia, ambicioso y divertido
+* Actividades de team building
+* Fruta en la oficina cada semana, de vez en cuando también se cuela algún bizcocho en nuestra cocina
 
 ## ¿Cómo aplico?
 Si tienes alguna duda que no este en esta página, simplemente péganos un toque a careers@fundeen.com . Si estas decido a formar parte Fundeen, completa este [formulario](https://fundeen-es.typeform.com/to/qR6ZBN) para conocerte un poco mejor ;)
