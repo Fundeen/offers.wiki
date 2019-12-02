@@ -49,7 +49,7 @@ Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar de
 ## Dónde lo harás
 Tenemos oficinas en Ávila y Madrid. Este puesto es para **nuestra oficina de Ávila** (en el centro, Plaza Santa Teresa), donde se encuentra nuestro equipo técnico. 
 
-Además nos escapamos al menos una vez al mes a la oficina de Madrid(Google Campus) para asistir a los eventos que allí se organizan.
+Además nos escapamos al menos una vez al mes a la oficina de Madrid (Google Campus) para asistir a los eventos que allí se organizan.
 
 ![Oficina Ávila](https://theopenoffice.com/media/k2/galleries/fundeen/2.jpg)
 
@@ -60,7 +60,7 @@ En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los
 * Conocimientos de maquetación y CSS
 * APIs REST
 * GIT
-* Pixel perfect, no queremos que nos rediseñes nuestra style guide pero es esencial que tengas aprecio por las interfaces y las buenas prácticas UX.
+* Pixel perfect, no queremos que nos rediseñes nuestra style guide(colaboramos con los cracks de [Mendesaltaren](https://mendesaltaren.com/)) pero es esencial que tengas aprecio por las interfaces y las buenas prácticas UX.
 ### Para ir a por el 10
 * Metodologías ágiles
 * Testing JS
