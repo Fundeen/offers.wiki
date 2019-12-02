@@ -47,7 +47,7 @@ Todo nuestro equipo merece una presentación especial pero colaboraras mas a men
 Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar desde casa por la tarde. Aunque, como todo en los primeros pasos de una startup, esto es flexible y negociable.
 
 ## Dónde lo harás
-Tenemos oficinas en Ávila y Madrid. Este puesto es para **nuestra oficina de Ávila**(en el centro, Plaza Santa Teresa), donde se encuentra nuestro equipo técnico. 
+Tenemos oficinas en Ávila y Madrid. Este puesto es para **nuestra oficina de Ávila** (en el centro, Plaza Santa Teresa), donde se encuentra nuestro equipo técnico. 
 
 Además nos escapamos al menos una vez al mes a la oficina de Madrid(Google Campus) para asistir a los eventos que allí se organizan.
 
