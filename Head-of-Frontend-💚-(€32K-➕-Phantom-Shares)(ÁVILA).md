@@ -21,10 +21,12 @@ Ya estarás empezando a rodar, aportando tu granito de arena y compartiendo tu v
 
 Es posible que tomes decisiones importantes en nuestro stack o se realicen cambios importantes para adaptar nuestro stack a tu forma de trabajar. Víctor tendrá cada vez menos peso en el equipo y tomaras las riendas de todo el departamento.
 
-Deberás implementar un sistema básico de testing que nos ayude a ser más fiables.Tambien habrás visto qué partes del código necesitan ser refactorizadas o cuales mejoradas y estarás manos a la obra.
+Deberás implementar un sistema básico de testing que nos ayude a ser más fiables. Tambien habrás visto qué partes del código necesitan ser refactorizadas o cuales mejoradas y estarás manos a la obra.
 
 ### En 6 meses
-La parte front estará controlada y tendrás claro que trabajar en Fundeen ha sido de las mejores decisiones de tu vida. En estos seis meses se realizarán funcionalidades vitales para el devenir de la compañia y tu serás uno de los responsables de su ejecución con exito.
+La parte front estará controlada y tendrás claro que trabajar en Fundeen ha sido de las mejores decisiones de tu vida. 
+
+En estos seis meses se realizarán funcionalidades vitales para el devenir de la compañia y tu serás uno de los responsables de su ejecución con exito.
 ![Yeah!](https://giphy.com/gifs/yeah-awwwww-8g63zqQ5RPt60)
 ## Cómo lo harás
 Todo el equipo tiene el foco en construir y cuidar nuestro producto, no queremos a nadie que caliente la silla.
