@@ -2,25 +2,29 @@ Fundeen, la start-up que permite a particulares invertir en proyectos de energí
 
 Actualmente somos un equipo de 9 personas dedicadas full-time (en Ávila y en Madrid). ¡Contarás con todo el apoyo del equipo y te transmitiremos toda nuestra energía para convertirnos en la mayor start-up de impacto en España! Únete a nosotros y ayúdanos a democratizar la inversión en energías renovables.
 ## Qué harás
-Serás el responsable del área Front y trabajarás codo con codo con el Head of Backend y el Head of Product. Contaras con Víctor(head of frontend hasta que llegues tu) para esta transición pero con total poder de decisión desde el minuto 1.
+Serás el responsable del área Front y trabajarás codo con codo con el Head of Backend y el Head of Product. Contaras con apoyo para esta transición pero con total poder de decisión desde el minuto 1.
 
-Tenemos un equipo pequeño pero matón, Emilio es nuestro frontend junior y Victor seguirá echando una mano cuando haga falta.
+Tenemos un equipo pequeño pero matón, Emilio es nuestro frontend junior y Víctor seguirá echando una mano cuando haga falta.
 
 Entre tus tareas principales deberás:
 * Desarrollar las nuevas funcionalidades
 * Mantener y actualizar todo nuestro stack front
 * Diseñar y ejecutar test unitarios y funcionales 
 ### En 1 mes...
-Conocerás que es Fundeen, asi como todas las funcionalidades que tenemos en nuestro roadmap. 
+Conocerás que es Fundeen, asi como todas las funcionalidades que tenemos en nuestro roadmap. No tenemos prisa, en este tiempo queremos que conozcas bien la infraestructura y tengamos una buena base para la toma de decisiones futuras. 
 
 Estarás tirando tus primeras líneas de código y continuando con las funcionalidades en desarrollo. Serás experto en catar los pinchos de tortilla de los viernes.
 
 ### En 3 meses
 Ya estarás empezando a rodar, aportando tu granito de arena y compartiendo tu visión de cómo crees que las cosas pueden mejorar. 
 
-### En 6 meses
-La parte front estará controlada y tendrás claro que trabajar en Fundeen ha sido de las mejores decisiones de tu vida.
+Es posible que tomes decisiones importantes en nuestro stack o se realicen cambios importantes para adaptar nuestro stack a tu forma de trabajar. Víctor tendrá cada vez menos peso en el equipo y tomaras las riendas de todo el departamento.
 
+Deberás implementar un sistema básico de testing que nos ayude a ser más fiables.Tambien habrás visto qué partes del código necesitan ser refactorizadas o cuales mejoradas y estarás manos a la obra.
+
+### En 6 meses
+La parte front estará controlada y tendrás claro que trabajar en Fundeen ha sido de las mejores decisiones de tu vida. En estos seis meses se realizarán funcionalidades vitales para el devenir de la compañia y tu serás uno de los responsables de su ejecución con exito.
+![Yeah!](https://giphy.com/gifs/yeah-awwwww-8g63zqQ5RPt60)
 ## Cómo lo harás
 Todo el equipo tiene el foco en construir y cuidar nuestro producto, no queremos a nadie que caliente la silla.
 
