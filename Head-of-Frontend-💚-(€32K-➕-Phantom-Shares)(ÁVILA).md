@@ -36,6 +36,7 @@ Nacho y Víctor estarán ahí para definir las nuevas funcionalidades y siguient
 
 ## Con quién lo harías
 Todo nuestro equipo merece una presentación especial pero colaboraras mas a menudo con:
+
 [Nacho Baustista](https://www.linkedin.com/in/nachobs/) (CEO) - Co-Fundador hace más de 2 años de Fundeen. Es una pieza fundamental en el día a día de Fundeen(aunque cada vez tiene menos tiempo). Conoce como nadie Fundeen y marca la estrategia de la empresa.
 
 [Víctor Gutiérrez](https://www.linkedin.com/in/victorgutierrezmartin/) (Head of Product) - Hasta hace unas semanas, head of frontend xD. Te guiara en tus primeras semanas y echara un cable al equipo de front cuando haga falta. 
