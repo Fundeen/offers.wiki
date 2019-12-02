@@ -1,7 +1,7 @@
 Fundeen, la start-up que permite a particulares invertir en proyectos de energías renovables, está creciendo y ... busca a un **Frontend Senior** que lidere esta revolución y lleve al siguiente nivel nuestro frontend.
 
-Actualmente cuenta con un equipo de 9 personas dedicadas full-time (en Ávila y en Madrid). ¡Contarás con todo el apoyo del equipo y te transmitiremos toda nuestra energía para convertirnos en la mayor start-up de impacto en España! Únete a nosotros y ayúdanos a democratizar la inversión en energías renovables.
-## Qué haras
+Actualmente somos un equipo de 9 personas dedicadas full-time (en Ávila y en Madrid). ¡Contarás con todo el apoyo del equipo y te transmitiremos toda nuestra energía para convertirnos en la mayor start-up de impacto en España! Únete a nosotros y ayúdanos a democratizar la inversión en energías renovables.
+## Qué harás
 
 ### En 1 mes...
 
@@ -20,6 +20,13 @@ Actualmente cuenta con un equipo de 9 personas dedicadas full-time (en Ávila y 
 ## Qué pedimos
 
 ## Qué ofrecemos
+Fundeen se está consolidando como la referencia del sector con un producto digital que cada vez es más potente, por ello es el mejor momento para unirse ya que podrás ser uno de los responsables de una solución tecnológica que revolucionara el mundo del crownfunding en renovables.
+
+Pero como de eso no se come, ademas ofrecemos:
+* Salaraio de **32.000€** brutos anuales
+* Horario flexible
+* **[Phantom Shares](https://lexgoapp.com/blog/que-son-las-phantom-shares-y-como-funcionan/)**, los exitos de Fundeen tendrán doble recompensa
+* Formar parte de una startup con un equipo joven, con experiencia, ambicioso y divertido
 
 ## ¿Cómo aplico?
 Si tienes alguna duda que no este en esta página, simplemente péganos un toque a careers@fundeen.com . Si estas decido a formar parte Fundeen, completa este [formulario](https://fundeen-es.typeform.com/to/qR6ZBN) para conocerte un poco mejor ;)
