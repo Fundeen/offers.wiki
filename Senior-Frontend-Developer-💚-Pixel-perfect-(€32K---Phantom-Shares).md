@@ -12,20 +12,31 @@ Actualmente somos un equipo de 9 personas dedicadas full-time (en Ávila y en Ma
 ## Cómo lo harás
 
 ## Con quién lo harías
+Todo nuestro equipo merece una presentación especial pero colaboraras mas a menudo con:
+[Nacho Baustista](https://www.linkedin.com/in/nachobs/)(CEO) - Co-Fundador hace más de 2 años de Fundeen. Es una pieza fundamental en el día a día de Fundeen(aunque cada vez tiene menos tiempo). Conoce como nadie Fundeen y marca la estrategia de la empresa.
+
+[Víctor Gutiérrez](https://www.linkedin.com/in/victorgutierrezmartin/)(Head of Product) - Hasta hace unas semanas, head of frontend xD. Te guiara en tus primeras semanas y echara un cable al equipo de front cuando haga falta. 
+
+[Guzmán Arce](https://www.linkedin.com/in/guzmanarcesaez/)(Backend Developer) - Famoso por sus tartas de queso y responsable de nuestros kilos de más. También conoce todas las tripas de Fundeen al dedillo.
+
+
+
+
 
 ## Cuándo lo harás
+Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar desde casa por la tarde. Aunque, como todo en los primeros pasos de una startup, esto es flexible y negociable.
 
 ## Dónde lo harás
 Tenemos oficinas en Ávila y Madrid. Este puesto es para nuestra oficina de Ávila(en el centro, Plaza Santa Teresa), donde se encuentra nuestro equipo técnico(frontend y backend). 
 
-Además podemos escaparnos algún dia a la oficina de Madrid(Google Campus) para asistir a los eventos que allí se organizan.
+Además podemos escaparnos algún día a la oficina de Madrid(Google Campus) para asistir a los eventos que allí se organizan.
 
-Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar desde casa por la tarde.
 ## Qué pedimos
 En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los días se levanten con el propósito de querer cambiar el mundo. Pero somos conscientes que solo con actitud no levantamos nuestro frontend en AWS, por eso esta es nuestra carta a los reyes magos:
-* Dominio de Javascript y experiencia de 4 años con frameworks Frontend, especialmente Angular 2
+* Experiencia equivalente a 4 o más años de experiencia en desarrollo Frontend
+* Soltura con frameworks o librerías: Angular, Vue.., ¡si es Angular mejor que mejor!
 * Conocimientos de maquetación y CSS
-* Experiencia en el consumo de APIs REST
+* APIs REST
 * GIT
 * Pixel perfect, no queremos que nos rediseñes nuestra style guide pero es esencial que tengas aprecio por las interfaces y las buenas prácticas UX.
 ### Para ir a por el 10
