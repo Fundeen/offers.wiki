@@ -11,7 +11,9 @@ Entre tus tareas principales deberás:
 * Mantener y actualizar todo nuestro stack front
 * Diseñar y ejecutar test unitarios y funcionales 
 ### En 1 mes...
-Conocerás que es Fundeen, asi como todas las funcionalidades que tenemos en nuestro roadmap. No tenemos prisa, en este tiempo queremos que conozcas bien la infraestructura y tengamos una buena base para la toma de decisiones futuras. 
+Conocerás que es Fundeen, asi como todas las funcionalidades que tenemos en nuestro roadmap. 
+
+No tenemos prisa, en este tiempo queremos que conozcas bien la infraestructura y tengamos una buena base para la toma de decisiones futuras. 
 
 Estarás tirando tus primeras líneas de código y continuando con las funcionalidades en desarrollo. Serás experto en catar los pinchos de tortilla de los viernes.
 
