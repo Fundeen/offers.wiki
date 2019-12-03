@@ -41,7 +41,11 @@ Todo nuestro equipo merece una presentación especial, pero colaborarás más a 
 
 [Víctor Gutiérrez](https://www.linkedin.com/in/victorgutierrezmartin/) (Head of Product) - Hasta hace unas semanas, head of frontend. Te guiará en tus primeras semanas y echará un cable al equipo de front cuando haga falta. 
 
-[Guzmán Arce](https://www.linkedin.com/in/guzmanarcesaez/) (Backend Developer) - Famoso por sus tartas de queso y responsable de nuestros kilos de más. También conoce todas las tripas de Fundeen al dedillo.
+[Guzmán Arce](https://www.linkedin.com/in/guzmanarcesaez/) (Head of Backend) - Conoce todas las tripas de Fundeen al dedillo y no hay reto tecnológico que se le resista. Famoso por sus tartas de queso y responsable de nuestros kilos de más.
+
+[Jose Manuel Gómez](https://www.linkedin.com/in/josemanuelcas/) (Senior Backend Developer) - Desarrollador curtido en mil batallas, dale un Arduino y dominará el mundo!
+
+[Emilio Jimenez](https://www.linkedin.com/in/emiliojimar/) (Junio Frontend Developer) - Nuestro frontend padawan, no hay problema que le venga grande, un ejemplo claro de actitud.
 
 ## Cuándo lo harás
 Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar desde casa por la tarde. Aunque, como todo, en los primeros pasos de una startup, esto es flexible y negociable.
