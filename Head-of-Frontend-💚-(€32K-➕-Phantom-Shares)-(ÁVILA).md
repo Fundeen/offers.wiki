@@ -4,7 +4,7 @@ Actualmente somos un equipo de 9 personas dedicadas full-time (en Ávila y en Ma
 ## Qué harás
 Serás el responsable del área Front y trabajarás codo con codo con el Head of Product y el Head of Backend. Contarás con apoyo para esta transición pero con total poder de decisión.
 
-Tenemos un equipo pequeño pero matón, un Frontend Junior y el actual Head of Frontend que seguirá echando una mano cuando haga falta. En la parte Back contamos con un desarrollador senior y Head of Backend.
+Actualmente somos un equipo pequeño, Víctor nuestro Head of Product que saltará a ser el Head of Product y será la persona a la que sustituyas, ademas contamos con la ayuda de un perfil junior. La parte Back está formada por el Head of Backend y un perfil Senior.
 
 Entre tus tareas principales deberás:
 * Desarrollar las nuevas funcionalidades
