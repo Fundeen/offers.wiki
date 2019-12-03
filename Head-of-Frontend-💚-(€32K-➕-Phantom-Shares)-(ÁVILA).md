@@ -4,11 +4,11 @@ Actualmente somos un equipo de 9 personas dedicadas full-time (en Ávila y en Ma
 ## Qué harás
 Serás el responsable del área Front y trabajarás codo con codo con el Head of Product y el Head of Backend. Contarás con apoyo para esta transición pero con total poder de decisión.
 
-Tenemos un equipo pequeño pero matón, un frontend junior y el actual head of frontend que seguirá echando una mano cuando haga falta. En la parte back contamos con un desarrollador senior y el responsable del backend.
+Tenemos un equipo pequeño pero matón, un Frontend Junior y el actual Head of Frontend que seguirá echando una mano cuando haga falta. En la parte Back contamos con un desarrollador senior y Head of Backend.
 
 Entre tus tareas principales deberás:
 * Desarrollar las nuevas funcionalidades
-* Mantener y actualizar todo nuestro stack front
+* Mantener y actualizar todo nuestro stack Front
 * Diseñar y ejecutar test unitarios y funcionales 
 ### En 1 mes...
 Conocerás qué es Fundeen, así como todas las funcionalidades que tenemos en nuestro roadmap. 
@@ -24,7 +24,7 @@ Es posible que tomes decisiones importantes en nuestro stack o se realicen cambi
 Deberás implementar un sistema básico de testing que nos ayude a ser más fiables. También habrás visto qué partes del código necesitan ser refactorizadas o cuales mejoradas y estarás manos a la obra.
 
 ### En 6 meses
-La parte front estará controlada y tendrás claro que trabajar en Fundeen ha sido de las mejores decisiones de tu vida. 
+La parte Front estará controlada y tendrás claro que trabajar en Fundeen ha sido de las mejores decisiones de tu vida. 
 
 En estos seis meses se realizarán funcionalidades vitales para el devenir de la compañía y tú serás uno de los responsables de su ejecución con éxito.
 
@@ -39,13 +39,13 @@ Todo nuestro equipo merece una presentación especial, pero colaborarás más a 
 
 [Nacho Bautista](https://www.linkedin.com/in/nachobs/) (CEO) - Co-Fundador hace más de 2 años de Fundeen. Es una pieza fundamental en el día a día de Fundeen(aunque cada vez tiene menos tiempo). Conoce como nadie Fundeen y marca la estrategia de la empresa.
 
-[Víctor Gutiérrez](https://www.linkedin.com/in/victorgutierrezmartin/) (Head of Product) - Hasta hace unas semanas, head of frontend. Te guiará en tus primeras semanas y echará un cable al equipo de front cuando haga falta. 
+[Víctor Gutiérrez](https://www.linkedin.com/in/victorgutierrezmartin/) (Head of Product) - Hasta hace unas semanas, Head of Frontend. Te guiará en tus primeras semanas y echará un cable al equipo de Front cuando haga falta. 
 
 [Guzmán Arce](https://www.linkedin.com/in/guzmanarcesaez/) (Head of Backend) - Conoce todas las tripas de Fundeen al dedillo y no hay reto tecnológico que se le resista. Famoso por sus tartas de queso y responsable de nuestros kilos de más.
 
 [Jose Manuel Gómez](https://www.linkedin.com/in/josemanuelcas/) (Senior Backend Developer) - Desarrollador curtido en mil batallas, dale un Arduino y dominará el mundo!
 
-[Emilio Jimenez](https://www.linkedin.com/in/emiliojimar/) (Junio Frontend Developer) - Nuestro frontend padawan, no hay problema que le venga grande, un ejemplo claro de actitud.
+[Emilio Jimenez](https://www.linkedin.com/in/emiliojimar/) (Junio Frontend Developer) - Nuestro Frontend padawan, no hay problema que le venga grande, un ejemplo claro de actitud.
 
 ## Cuándo lo harás
 Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar desde casa por la tarde. Aunque, como todo, en los primeros pasos de una startup, esto es flexible y negociable.
@@ -58,7 +58,7 @@ Además, nos escapamos al menos una vez al mes a la oficina de Madrid (Google Ca
 ![Oficina Ávila](https://theopenoffice.com/media/k2/galleries/fundeen/2.jpg)
 
 ## Qué pedimos
-En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los días se levanten con el propósito de querer cambiar el mundo. Pero somos conscientes que solo con actitud no levantamos nuestro frontend en AWS, por eso, esta es nuestra carta a los reyes magos:
+En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los días se levanten con el propósito de querer cambiar el mundo. Pero somos conscientes que solo con actitud no levantamos nuestro Frontend en AWS, por eso, esta es nuestra carta a los reyes magos:
 * Al menos 4 años de experiencia en desarrollo Frontend
 * Soltura con frameworks o librerías: Angular, Vue.., ¡si es Angular mejor que mejor!
 * Conocimientos de maquetación y CSS
