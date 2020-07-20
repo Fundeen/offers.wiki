@@ -59,7 +59,7 @@ Además, nos escapamos al menos una vez al mes a la oficina de Madrid (Google Ca
 
 ## Qué pedimos
 En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los días se levanten con el propósito de querer cambiar el mundo. Pero somos conscientes que solo con actitud no levantamos nuestro Frontend en AWS, por eso, esta es nuestra carta a los reyes magos:
-* Al menos 4 años de experiencia en desarrollo Frontend
+* Entre 2 y 4 años de experiencia en desarrollo Frontend
 * Soltura con frameworks o librerías: Angular, Vue.., ¡si es Angular mejor que mejor!
 * Conocimientos de maquetación y CSS
 * APIs REST
