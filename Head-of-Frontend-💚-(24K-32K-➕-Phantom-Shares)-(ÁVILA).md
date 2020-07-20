@@ -74,7 +74,7 @@ En Fundeen buscamos personas que tengan más actitud que aptitud y que todos los
 Fundeen se está consolidando como la referencia del sector con un producto digital que cada vez es más potente, por ello es el mejor momento para unirse ya que podrás ser uno de los responsables de una solución tecnológica que revolucionará el mundo del crownfunding en renovables.
 
 Pero como de eso no se come, además ofrecemos:
-* Salario de **32.000€** brutos anuales
+* Salario de **24.000€** a **32.000€** brutos anuales
 * **[Phantom Shares](https://lexgoapp.com/blog/que-son-las-phantom-shares-y-como-funcionan/)**, los éxitos de Fundeen tendrán doble recompensa
 * Horario flexible
 * Formar parte de una startup con un equipo joven, con experiencia, ambicioso y divertido
