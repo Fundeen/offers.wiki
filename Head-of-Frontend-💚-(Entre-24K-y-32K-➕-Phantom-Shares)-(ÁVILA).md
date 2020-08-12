@@ -80,7 +80,7 @@ Pero como de eso no se come, además ofrecemos:
 * Formar parte de una startup con un equipo joven, con experiencia, ambicioso y divertido
 * Actividades de team building
 * Fruta en la oficina cada semana, de vez en cuando también se cuela [algún dulce](https://www.instagram.com/p/BxwhVowIG93/?utm_source=ig_web_copy_link) en nuestra cocina
-* Trabajar en la mejor [oficina](https://theopenoffice.com/media/k2/galleries/fundeen/2.jpg) del centro de Ávila
+* Trabajar en la mejor [oficina](https://innovadores.larazon.es/uploads/innovadores/noticias/15774438935e05e235e019d1066765113.jpg) del centro de Ávila
 
 ## ¿Cómo aplico?
 Si tienes alguna duda que no esté en esta página, simplemente péganos un toque a careers@fundeen.com . Si estás decidido a formar parte de Fundeen, completa este [formulario](https://fundeen-es.typeform.com/to/qR6ZBN) para conocerte un poco mejor ;)
