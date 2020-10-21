@@ -43,8 +43,6 @@ Todo nuestro equipo merece una presentación especial, pero colaborarás más a 
 
 [Guzmán Arce](https://www.linkedin.com/in/guzmanarcesaez/) (Head of Backend) - Conoce todas las tripas de Fundeen al dedillo y no hay reto tecnológico que se le resista. Famoso por sus tartas de queso y responsable de nuestros kilos de más.
 
-[Jose Manuel Gómez](https://www.linkedin.com/in/josemanuelcas/) (Senior Backend Developer) - Desarrollador curtido en mil batallas, dale un Arduino y dominará el mundo!
-
 [Emilio Jimenez](https://www.linkedin.com/in/emiliojimar/) (Junio Frontend Developer) - Nuestro Frontend padawan, no hay problema que le venga grande, un ejemplo claro de actitud.
 
 ## Cuándo lo harás
@@ -53,7 +51,7 @@ Nuestro horario es flexible, además si trabajas de 8h a 14h podrás trabajar de
 ## Dónde lo harás
 Tenemos oficinas en Ávila y Madrid. Este puesto es para **nuestra oficina de Ávila** (en el centro, Plaza Santa Teresa), donde se encuentra nuestro equipo técnico. 
 
-Además, nos escapamos al menos una vez al mes a la oficina de Madrid (Google Campus) para asistir a los eventos que allí se organizan.
+Además, nos escapamos al menos una vez al mes a la oficina de Madrid.
 
 ![Oficina Ávila](https://innovadores.larazon.es/uploads/innovadores/noticias/15774438935e05e235e019d1066765113.jpg)
 
