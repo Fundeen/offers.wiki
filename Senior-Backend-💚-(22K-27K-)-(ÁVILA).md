@@ -1,21 +1,23 @@
-Fundeen, la start-up que permite a particulares invertir en proyectos de energías renovables, está creciendo y ... busca a un **Senior Frontend** que lidere esta revolución y lleve al siguiente nivel nuestro frontend.
+Fundeen, la start-up que permite a particulares invertir en proyectos de energías renovables, está creciendo y ... busca a un **Senior Backend** para echar una mano con las tripas de nuestra plataforma y convertirse en el futuro sheriff del backend.
 
 Actualmente somos un equipo de 9 personas dedicadas full-time (en Ávila y en Madrid). ¡Contarás con todo el apoyo del equipo y te transmitiremos toda nuestra energía para convertirnos en la mayor start-up de impacto en España! Únete a nosotros y ayúdanos a democratizar la inversión en energías renovables.
 ## Qué harás
-Serás el responsable del área Front y trabajarás codo con codo con el Head of Product y el Head of Backend. Contarás con apoyo para esta transición pero con total poder de decisión.
+Serás uno más del equipo de producto y una pieza clave de nuestro backend. Tendrás el apoyo de Guzmán, nuestro Head of Backend.
 
-Actualmente somos un equipo pequeño, Víctor nuestro Head of Frontend que saltará a ser el Head of Product y será la persona a la que sustituyas. Además contarás con la ayuda de un perfil junior que lleva más de 6 meses con nosotros. La parte Back está formada por el Head of Backend y un perfil Senior, no hay 'fregao' que no solucionen juntos. Tendrás apoyo constante de todo el equipo pero en especial de Víctor, que intentará ayudarte con tu transición.
+Con nuestras últimas contrataciones tendremos al equipo de producto listo para afrontar todos los retos que tengamos por delante. Nuestro Head of Product marcará el camino del equipo y del producto, apoyado por el Data Analyst. En la parte front contamos con el Head of Frontend(en proceso de contratación) y un perfil junior. La parte Back estará formada por el Head of Backend y ¿tú?.
 
 Entre tus tareas principales deberás:
 * Desarrollar las nuevas funcionalidades
-* Mantener y actualizar todo nuestro stack Front
+* Mantener y actualizar todo nuestro stack
 * Diseñar y ejecutar test unitarios y funcionales 
+
 ### En 1 mes...
 Conocerás qué es Fundeen, así como todas las funcionalidades que tenemos en nuestro roadmap. 
 
 No tenemos prisa, en este tiempo queremos que conozcas bien la infraestructura y tengamos una buena base para la toma de decisiones futuras. 
 
 Estarás tirando tus primeras líneas de código y continuando con las funcionalidades en desarrollo.
+
 ### En 3 meses
 Ya estarás empezando a rodar, aportando tu granito de arena y compartiendo tu visión de cómo crees que las cosas pueden mejorar. 
 
